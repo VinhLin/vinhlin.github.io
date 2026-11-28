@@ -25,6 +25,8 @@ Mình có nền tảng **Vật lý điện tử** và đang làm trong lĩnh v�
 
 Mục tiêu của mình là trở thành một kỹ sư có chiều sâu ở IoT/hardware, đồng thời đủ rộng về system, network, security và DevOps để thiết kế được giải pháp hoàn chỉnh.
 
+![Mindmap](/image/Mindmap.png)
+
 ## Hiện đang học và xây
 
 - Dùng **Rust** cho ứng dụng hệ thống và embedded Linux; tiếp tục dùng PlatformIO khi cần phát triển firmware MCU nhanh.

@@ -27,8 +27,9 @@ Mở khóa thiết bị kết hợp với trích xuất toàn bộ dữ liệu n
 Cài đặt ứng dụng tùy ý từ xa từ một thị trường không chính thức hoặc máy chủ của kẻ tấn công
 
 -----------------------------------------------------------------------------------
-
-
+## [Paperclip](https://github.com/paperclipai/paperclip)
+- Tham khảo: https://www.youtube.com/watch?v=7RVf25Rg0Mc&list=WL&index=4
+> *If OpenClaw is an employee, Paperclip is the company.* </br>
 
 
 

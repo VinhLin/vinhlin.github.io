@@ -2,6 +2,10 @@
 
 ### Mở Powershell
 ```
+cd D:\7_vinhlin.github.io
+```
+hoặc:
+```
 cd E:\1_Github\vinhlin.github.io
 ```
 - Tạo một bài viết:
@@ -24,6 +28,12 @@ npx pagefind --site "docs" --output-subdir "pagefind"
 ```
 ./build_blog.ps1
 ```
+- Nếu PowerShell báo `build_blog.ps1 is not digitally signed` sau khi tải repo dưới dạng ZIP, hãy chắc chắn source là đáng tin cậy rồi bỏ dấu chặn tải xuống cho riêng file script:
+```powershell
+Unblock-File -LiteralPath .\build_blog.ps1
+.\build_blog.ps1
+```
+- `Unblock-File` không thay đổi Execution Policy của máy và thường xử lý được trường hợp `RemoteSigned`. Nếu `Get-ExecutionPolicy -List` cho thấy `MachinePolicy`/`UserPolicy` bị quản trị đặt `AllSigned`, cần dùng script đã ký bởi chứng thư được máy tin cậy hoặc nhờ quản trị viên; không thể sửa từ bên trong `.ps1` vì PowerShell chặn file trước khi chạy nội dung.
 
 ### Biên tập có AI hỗ trợ
 Phần “AI hỗ trợ” là **quy trình biên tập khi viết bài**, không phải tính năng AI tự chạy trên website. Hiện blog không tự gọi model, không tự sinh nội dung và chưa có chatbot. Anh có thể dùng ChatGPT, Codex hoặc một trợ lý AI khác để hỗ trợ các việc sau:

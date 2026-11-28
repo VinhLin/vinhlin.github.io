@@ -1,6 +1,6 @@
 +++
 title = 'Blog_Page'
-date = 2026-10-13T10:38:05+07:00
+date = 2026-11-28T10:38:05+07:00
 draft = true
 +++
 
@@ -9,6 +9,9 @@ Date	|		Mô tả				|
 3/4/2026 | Khởi tạo bài viết				|
 25/4/2026| Cập nhật những tính năng đã làm được		|
 13/10/2026| So sánh việc build Blog với Wiki		|
+28/11/2026| Build lại UI/UX cho blog			|
+
+## Giai đoạn 1:
 
 Mình thỉnh thoảng cũng tham khảo tài liệu trên trang blog của anh này, [Thuan Bui](https://thuanbui.me/)
 
@@ -39,7 +42,7 @@ Cũng đú theo dùng [PageSpeed Insights](https://pagespeed.web.dev/) để che
 ![Hình 4](/image/Others/Blog_Page/Hinh_4.png)
 
 -----------------------------------------
-## Cập nhật 25/4/2026
+## Giai đoạn 2: Cập nhật 25/4/2026
 - Nay ngày 25/4/2026, ngồi note lại những tính năng đã được cải thiện trên blog này.
 - Ban đầu blog dựa trên **themes/maverick**, mang phong cách tối giản và rất simple.
 - Dần dần mình tham khảo và muốn cải thiện thêm những tính năng như:
@@ -57,7 +60,7 @@ Cũng đú theo dùng [PageSpeed Insights](https://pagespeed.web.dev/) để che
 - Tạm thời là như vậy, có thể sau này sẽ cập nhật những tính năng hữu ích khác, nhưng vẫn giữ phong cách **tối giản**.
 
 ----------------------------------------
-## Cập nhật 13/10/2026
+## Giai đoạn 3: Cập nhật 13/10/2026
 - Dạo gần đây mình thấy có rất nhiều bài viết hay nội dung AI nói về việc xây dựng **second brain** *(bộ não thứ 2)*
 - **Notion** hoặc bây giờ là [outline](https://www.getoutline.com/) để xây dựng document cho bản thân.
 - Thế là bây giờ mình đặt câu hỏi cho AI:
@@ -71,5 +74,17 @@ Cũng đú theo dùng [PageSpeed Insights](https://pagespeed.web.dev/) để che
 
 - Đúng là hiện tại trang blog này là nơi để mình search nhanh về các bài viết kỹ thuật. Không phụ thuộc vào resource homelab.
 - Tuy nhiên công cụ Notion hay Outline cũng là thứ mình có thể ngâm cứu, nếu dự tính trong tương lai cần mở rộng document.
+
+> ***Note:** Mình đã build thành công **wiki cá nhân**, xem thêm bài viết [RAG Model](http://172.16.20.18:1313/posts/system-devops/rag_model/)*
+
+----------------------------------------
+## Giai đoạn 4: Cập nhật 28/11/2026
+- Mình đã nhờ AI view và sửa lại code để điều chỉnh lại UI/UX cho trang blog.
+- Sau nhiều lần trao đổi, cuối cùng mình trải nghiệm thấy khá là ưng ý và cũng đầy đủ tính năng cơ bản:
+
+![Hình 10](/image/Others/Blog_Page/Hinh_10.png)
+
+- Mình vẫn sẽ tiếp tục cải thiện thêm cho trang blog này. =]]
+
 
 

@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/others/blog_page/</loc>
+    <lastmod>2026-11-28T10:38:05+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
+    <lastmod>2026-11-28T10:38:05+07:00</lastmod>
+  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/projects/</loc>
     <lastmod>2026-11-28T00:00:00+07:00</lastmod>
   </url><url>
@@ -20,9 +26,6 @@
     <loc>https://blog.vinhld-homelab.io.vn/about/</loc>
     <lastmod>2026-11-28T00:00:00+07:00</lastmod>
   </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
-    <lastmod>2026-11-13T12:40:01+07:00</lastmod>
-  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/others/vietnix_test/</loc>
     <lastmod>2026-11-13T12:40:01+07:00</lastmod>
   </url><url>
@@ -40,9 +43,6 @@
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/cybersecurity/technical/ctf_sherlock/</loc>
     <lastmod>2026-10-14T16:49:36+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/posts/others/blog_page/</loc>
-    <lastmod>2026-10-13T10:38:05+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/iot/hardware/fix_milife_e15/</loc>
     <lastmod>2026-10-12T15:12:21+07:00</lastmod>
@@ -424,9 +424,6 @@
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/cybersecurity/news/</loc>
     <lastmod>2024-08-26T19:27:53+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/changelog/</loc>
-    <lastmod>2024-08-26T15:21:41+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/cybersecurity/technical/protect_camera/</loc>
     <lastmod>2024-08-18T11:07:18+07:00</lastmod>

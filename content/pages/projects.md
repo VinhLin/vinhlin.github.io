@@ -18,6 +18,8 @@ Hạ tầng tự vận hành cho gia đình và cửa hàng nhỏ, đồng thờ
 
 [Đọc ghi chú về systems & DevOps](/posts/?topic=system-devops)
 
+![Dashboard HOMELAB](/image/Dashboard_HOMELAB.png)
+
 ## Trợ lý AI cá nhân
 
 Thử nghiệm trợ lý cá nhân chạy trên homelab, kết nối OpenClaw với Telegram; hướng phát triển tiếp theo là kho tri thức cá nhân có truy xuất nguồn (RAG).
