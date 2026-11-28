@@ -1,23 +1,56 @@
 {{ define "main" }}
-<section>
-  <h2 class="post">{{ .Title }}</h2>
-  {{ .Content }}
-  {{ if ne .Section "pages" }}
-  <div class="post-date">
-    <span class="g time">{{ .Date.Format "January 2, 2006" }}</span> &#8729;
-    {{ $taxonomy := "tags" }}{{ with .Param $taxonomy }}
-    {{ range $index, $tag := . }}{{ with $.Site.GetPage (printf "/%s/%s" $taxonomy $tag) -}}
-    <a href="{{ .Permalink }}">{{ $tag | urlize }}</a>
-    {{- end -}}{{- end -}}
-    {{ end }}
-  </div>
-  {{ end }}
-</section>
-{{ if eq .Section "posts" }}
-{{ if eq .Site.Params.comments.enabled true }}
-<div id="comments">
-  {{ partial "comments.html" $ }}
-</div>
+{{ $title := replace .Title "_" " " }}
+{{ $topicLabel := "Ghi chú khác" }}
+{{ $path := lower .RelPermalink }}
+{{ if hasPrefix $path "/posts/iot/" }}
+  {{ $topicLabel = "Embedded & IoT" }}
+{{ else if hasPrefix $path "/posts/system-devops/" }}
+  {{ $topicLabel = "Systems & DevOps" }}
+{{ else if hasPrefix $path "/posts/cybersecurity/" }}
+  {{ $topicLabel = "Security" }}
 {{ end }}
+
+<article class="single-page" {{ if eq .Section "posts" }}data-pagefind-body{{ end }}>
+  <header class="post-header">
+    {{ if eq .Section "posts" }}
+    <p class="eyebrow">FIELD NOTE <span aria-hidden="true">/</span> {{ $topicLabel }}</p>
+    {{ else }}
+    <p class="eyebrow">VINHLD · HOMELAB NOTES</p>
+    {{ end }}
+    <h1>{{ $title }}</h1>
+    {{ with .Description }}<p class="post-deck">{{ . }}</p>{{ end }}
+    {{ if eq .Section "posts" }}
+    <div class="post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
+      <span aria-hidden="true">·</span>
+      <span>{{ .ReadingTime }} phút đọc</span>
+      <span class="topic-label" data-pagefind-filter="topic">{{ $topicLabel }}</span>
+    </div>
+    {{ end }}
+  </header>
+  {{ if and (eq .Section "posts") (gt .WordCount 900) }}
+  <details class="post-toc">
+    <summary>Mục lục bài viết</summary>
+    {{ .TableOfContents }}
+  </details>
+  {{ end }}
+  <div class="prose">
+    {{ .Content }}
+  </div>
+</article>
+
+{{ if and (eq .Section "posts") (.GetTerms "tags") }}
+<nav class="post-tags" aria-label="Thẻ bài viết">
+  {{ range .GetTerms "tags" }}
+    {{ $tagLabel := replace .LinkTitle "_" " " }}
+    <a class="topic-label" href="{{ .RelPermalink }}">{{ $tagLabel }}</a>
+  {{ end }}
+</nav>
+{{ end }}
+
+{{ if and (eq .Section "posts") .Site.Params.comments.enabled }}
+<div id="comments">
+  {{ partial "comments.html" . }}
+</div>
 {{ end }}
 {{ end }}

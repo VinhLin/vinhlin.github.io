@@ -1,22 +1,22 @@
-<header>
-<p style="padding: 0;margin: 0;">
-  <a href="/">
-    <b>{{ .Site.Title }}</b>
-    <span class="text-stone-500 animate-blink">▮</span>
+<header class="site-header">
+  <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="{{ .Site.Title }} — trang chủ">
+    <span class="brand-mark" aria-hidden="true">V.</span>
+    <span class="brand-name">{{ .Site.Title }}<small>ENGINEERING NOTES</small></span>
   </a>
-</p>
-<div class="header-actions">
-  <ul style="padding: 0;margin: 0;">
-    {{ $currentPage := . }}
-    {{ range .Site.Menus.main }}
-    <li class="{{ if $currentPage.HasMenuCurrent "main" . }}active{{ end }}">
-      <a href="{{ .URL }}"><span>{{ .Name }}</span></a>
-      {{ end }}
-    </li>
-  </ul>
-  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-    <span class="theme-toggle__icon" aria-hidden="true">◐</span>
-  </button>
-</div>
+  <div class="header-actions">
+    <nav class="primary-nav" aria-label="Điều hướng chính">
+      <ul>
+        {{ $currentPage := . }}
+        {{ range .Site.Menus.main }}
+        {{ $isCurrent := or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}
+        <li>
+          <a href="{{ .URL }}" {{ if $isCurrent }}aria-current="page"{{ end }}>{{ .Name }}</a>
+        </li>
+        {{ end }}
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Bật giao diện tối" title="Bật giao diện tối">
+      <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+    </button>
+  </div>
 </header>
-<hr class="hr-list" style="padding: 0;margin: 0;">

@@ -2,7 +2,7 @@
 
 ### Mở Powershell
 ```
-cd D:\7_vinhlin.github.io
+cd E:\1_Github\vinhlin.github.io
 ```
 - Tạo một bài viết:
 ```
@@ -24,6 +24,26 @@ npx pagefind --site "docs" --output-subdir "pagefind"
 ```
 ./build_blog.ps1
 ```
+
+### Biên tập có AI hỗ trợ
+Phần “AI hỗ trợ” là **quy trình biên tập khi viết bài**, không phải tính năng AI tự chạy trên website. Hiện blog không tự gọi model, không tự sinh nội dung và chưa có chatbot. Anh có thể dùng ChatGPT, Codex hoặc một trợ lý AI khác để hỗ trợ các việc sau:
+
+1. Đưa bản nháp hoặc ghi chú của bài viết cho AI, rồi yêu cầu đề xuất tiêu đề dễ hiểu, `description`, tags phù hợp hoặc alt text cho ảnh. Ví dụ: “Đọc ghi chú này, đề xuất 3 tiêu đề, một mô tả dưới 160 ký tự và 3–5 tags ngắn. Không tự thêm thông tin kỹ thuật chưa có trong ghi chú.”
+2. Kiểm tra lại từng đề xuất — nhất là lệnh, thông số, tên sản phẩm và nguồn tham khảo. AI chỉ gợi ý; tác giả chịu trách nhiệm về nội dung cuối cùng.
+3. Tự đưa nội dung đã duyệt vào front matter ở đầu file Markdown. Archetype của Hugo đã có sẵn các trường `title`, `description`, `tags` và `draft`; ví dụ:
+
+```toml
++++
+title = 'Đọc dữ liệu BME280 với ESP32'
+description = 'Cách kết nối cảm biến BME280 với ESP32 qua I2C.'
+tags = ['ESP32', 'BME280', 'I2C']
+draft = true
++++
+```
+
+Khi Hugo build site, metadata này được xuất thành HTML tĩnh; tag trở thành liên kết đến trang gom các bài cùng tag. Người đọc chỉ tải trang đã build — trình duyệt không gọi AI/model và không cần API key. Search hiện tại cũng là tìm kiếm tĩnh bằng Pagefind, không phải tìm kiếm AI. Các bài cũ không tự được gán tags: muốn tag hiện trên bài thì cần thêm `tags` vào front matter của bài đó.
+
+Không đưa API key vào JavaScript phía trình duyệt hoặc commit vào repo. Nếu sau này muốn có tính năng hỏi đáp AI cho độc giả, cần làm riêng một API/Worker bảo vệ khóa và trả lời kèm liên kết nguồn từ bài viết.
 
 ### Tổng hợp các icon:
 ```

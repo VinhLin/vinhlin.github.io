@@ -14,19 +14,19 @@
         }
       })();
     </script>
-    <meta name="author" content="Liste - {{ .Site.BaseURL }}">
-    <title>{{ if eq .IsHome true }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-    <meta name="description" content="{{ if ne .Description "" }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <meta name="author" content="{{ .Site.Params.author }}">
+    {{ $pageTitle := replace .Title "_" " " }}
+    <title>{{ if .IsHome }}{{ .Site.Title }} — ghi chép kỹ thuật{{ else }}{{ $pageTitle }} | {{ .Site.Title }}{{ end }}</title>
+    {{ $description := .Description }}
+    {{ if not $description }}{{ $description = .Summary | plainify | htmlUnescape | truncate 160 }}{{ end }}
+    {{ if not $description }}{{ $description = .Site.Params.description }}{{ end }}
+    <meta name="description" content="{{ $description }}">
     {{ template "_internal/opengraph.html" . }}
     {{ template "_internal/schema.html" . }}
-    {{ template "_internal/google_analytics.html" . }}
     <link rel="canonical" href="{{ .Permalink }}">
-    <link rel="icon" href="{{ .Site.BaseURL }}/assets/favicon.ico">
-    <link rel="dns-prefetch" href="https://www.google-analytics.com">
-    <link href="https://www.google-analytics.com" rel="preconnect" crossorigin>
-    <link rel="alternate" type="application/atom+xml" title="{{ .Site.Title }}" href="{{ .Site.BaseURL }}/atom.xml" />
-    <link rel="alternate" type="application/json" title="{{ .Site.Title }}" href="{{ .Site.BaseURL }}/feed.json" />
-    <link rel="shortcut icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=">
+    <link rel="icon" href="{{ "assets/favicon.ico" | relURL }}">
+    <link rel="alternate" type="application/atom+xml" title="{{ .Site.Title }}" href="{{ "atom.xml" | absURL }}">
+    <link rel="alternate" type="application/json" title="{{ .Site.Title }}" href="{{ "feed.json" | absURL }}">
     {{ $styles := resources.Get "scss/styles.scss" | toCSS (dict "outputStyle" "compressed") | minify }}
     {{ $styles_extra := resources.Get "scss/_extra.scss" | toCSS (dict "outputStyle" "compressed") | minify }}
     <style>{{ $styles.Content | safeCSS }} {{ $styles_extra.Content | safeCSS }}</style>
@@ -39,7 +39,7 @@
       "name": "{{ .Site.Title }}",
       "url": "{{ .Site.BaseURL }}",
       "description": "{{ .Site.Params.description }}",
-      "thumbnailUrl": "{{ .Site.Params.Logo | absURL }}",
+      "thumbnailUrl": "{{ .Site.Params.logo | absURL }}",
       "license": "{{ .Site.Params.Copyright }}"
   }
   </script>
@@ -51,11 +51,11 @@
       "@context": "http://schema.org",
       "@type": "BlogPosting",
       "articleSection": "{{ .Section }}",
-      "name": "{{ .Title | safeJS }}",
-      "headline": "{{ .Title | safeJS }}",
+      "name": "{{ $pageTitle | safeJS }}",
+      "headline": "{{ $pageTitle | safeJS }}",
       "alternativeHeadline": "{{ .Params.lead }}",
       "description": "{{ if .Description }}{{ .Description | safeJS }}{{ else }}{{if .IsPage}}{{ .Summary  }}{{ end }}{{ end }}",
-      "inLanguage": {{ .Site.LanguageCode | default "en-us" }},
+      "inLanguage": "{{ .Site.LanguageCode | default "vi-VN" }}",
       "isFamilyFriendly": "true",
       "mainEntityOfPage": {
           "@type": "WebPage",
@@ -92,8 +92,8 @@
       "image": {{ if .Params.images }}[{{ range $i, $e := .Params.images }}{{ if $i }}, {{ end }}"{{ $e | absURL }}"{{ end }}]{{ else }}"{{ .Site.Params.logo | absURL }}"{{ end }},
       "url" : "{{ .Permalink }}",
       "wordCount" : "{{ .WordCount }}",
-      "genre" : [ {{ range $index, $tag := .Params.tags }}{{ if $index }}, {{ end }}"{{ $tag }}" {{ end }}],
-      "keywords" : [ {{ range $index, $tag := .Params.tags }}{{ if $index }}, {{ end }}"{{ $tag }}" {{ end }}]
+      "genre" : [ {{ range $index, $tag := .Params.tags }}{{ if $index }}, {{ end }}"{{ replace $tag "_" " " }}" {{ end }}],
+      "keywords" : [ {{ range $index, $tag := .Params.tags }}{{ if $index }}, {{ end }}"{{ replace $tag "_" " " }}" {{ end }}]
   }
   </script>
   {{ end }}

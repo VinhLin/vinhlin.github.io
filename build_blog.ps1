@@ -1,24 +1,23 @@
-# Chuyển trực tiếp đến thư mục chứa project của bạn
-Set-Location -Path "D:\7_vinhlin.github.io"
+$ErrorActionPreference = 'Stop'
 
-Write-Host "--- Running Build Blog (Hugo + Pagefind) ---" -ForegroundColor Cyan
+Push-Location $PSScriptRoot
+try {
+    Write-Host "--- Building blog with Hugo + Pagefind ---" -ForegroundColor Cyan
 
-# 1. Chạy Hugo Build
-Write-Host "[1/2] Run Hugo build in folder /docs..." -ForegroundColor Yellow
-hugo --config hugo.toml -D
+    Write-Host "[1/2] Building static pages..." -ForegroundColor Yellow
+    hugo --config hugo.toml -D
+    if ($LASTEXITCODE -ne 0) {
+        throw "Hugo build failed with exit code $LASTEXITCODE."
+    }
 
-if ($LASTEXITCODE -ne 0) {
-    Write-Host "Error: Hugo build fail!" -ForegroundColor Red
-    exit $LASTEXITCODE
+    Write-Host "[2/2] Creating the Pagefind search index..." -ForegroundColor Yellow
+    npx pagefind --site "docs" --output-subdir "pagefind"
+    if ($LASTEXITCODE -ne 0) {
+        throw "Pagefind indexing failed with exit code $LASTEXITCODE."
+    }
+
+    Write-Host "Build complete. The static site is ready in docs/." -ForegroundColor Green
 }
-
-# 2. Chạy Pagefind Indexing
-Write-Host "[2/2] Run Pagefind indexing in /docs/pagefind..." -ForegroundColor Yellow
-npx pagefind --site "docs" --output-subdir "pagefind"
-
-if ($LASTEXITCODE -ne 0) {
-    Write-Host "Error: Pagefind indexing fail!" -ForegroundColor Red
-    exit $LASTEXITCODE
+finally {
+    Pop-Location
 }
-
-Write-Host "--- Finished! Blog ready push to GitHub ---" -ForegroundColor Green
