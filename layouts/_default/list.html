@@ -1,12 +1,47 @@
 {{ define "main" }}
-<section>
+<section class="archive-page">
+  {{ if eq .Section "posts" }}
+  <header class="archive-heading">
+    <p class="eyebrow">THE NOTES ARCHIVE</p>
+    <h1>Ghi chú kỹ thuật</h1>
+    <p class="archive-intro">{{ len .Pages }} bài viết về IoT, hệ thống, security và những thử nghiệm đang học.</p>
+  </header>
+  {{ end }}
   {{ .Content }}
-  <ul reversed class="list">
+
+  {{ if eq .Section "posts" }}
+  <nav class="archive-filters" aria-label="Lọc ghi chú" data-archive-filters>
+    <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">Tất cả</button>
+    <button type="button" class="filter-chip" data-filter="iot" aria-pressed="false">Embedded &amp; IoT</button>
+    <button type="button" class="filter-chip" data-filter="system-devops" aria-pressed="false">Systems &amp; DevOps</button>
+    <button type="button" class="filter-chip" data-filter="cybersecurity" aria-pressed="false">Security</button>
+    <button type="button" class="filter-chip" data-filter="others" aria-pressed="false">Ghi chú khác</button>
+  </nav>
+  <p class="archive-status" data-archive-status aria-live="polite"></p>
+  {{ end }}
+
+  <ul class="post-list" {{ if eq .Section "posts" }}data-post-archive{{ end }}>
     {{ range .Pages }}
-      <li>
-        <a class="link" href="{{ .Permalink }}" title="{{ .Title }}">{{ .Title }}</a>
-        <hr class="hr-list">
-        <time class="g time" datetime="{{ dateFormat "2006-01-02" .Date }}">{{ dateFormat "02/01/06" .Date }}</time>
+      {{ $title := replace .Title "_" " " }}
+      {{ $summary := .Description }}
+      {{ if not $summary }}{{ $summary = .Summary | plainify | htmlUnescape | truncate 180 }}{{ end }}
+      {{ $topicKey := "others" }}
+      {{ $topicLabel := "Ghi chú khác" }}
+      {{ $path := lower .RelPermalink }}
+      {{ if hasPrefix $path "/posts/iot/" }}
+        {{ $topicKey = "iot" }}{{ $topicLabel = "Embedded & IoT" }}
+      {{ else if hasPrefix $path "/posts/system-devops/" }}
+        {{ $topicKey = "system-devops" }}{{ $topicLabel = "Systems & DevOps" }}
+      {{ else if hasPrefix $path "/posts/cybersecurity/" }}
+        {{ $topicKey = "cybersecurity" }}{{ $topicLabel = "Security" }}
+      {{ end }}
+      <li class="post-card" {{ if eq $.Section "posts" }}data-topic="{{ $topicKey }}"{{ end }}>
+        <div class="post-card-heading">
+          <h2><a href="{{ .RelPermalink }}">{{ $title }}</a></h2>
+          <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>
+        </div>
+        {{ with $summary }}<p class="post-summary">{{ . }}</p>{{ end }}
+        {{ if eq $.Section "posts" }}<span class="topic-label">{{ $topicLabel }}</span>{{ end }}
       </li>
     {{ end }}
   </ul>

@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="{{ .Site.LanguageCode | default "en-us" }}">
+<html lang="{{ .Site.LanguageCode | default "vi-VN" }}">
   {{ partial "head.html" . }}
   <body>
     <a class="skip-link" href="#main">Skip to main</a>
-    <main id="main">
-      <div class="content">
-        {{ partial "header.html" . }}
+    <div class="site-shell">
+      {{ partial "header.html" . }}
+      <main id="main" class="content">
         {{ block "main" . }}{{ end }}
-        {{ partial "footer.html" . }}
-      </div>
-    </main>
+      </main>
+      {{ partial "footer.html" . }}
+    </div>
     {{ partial "back-to-top.html" . }}
   </body>
 </html>

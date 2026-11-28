@@ -1,6 +1,6 @@
-baseURL = 'https://vinhlin.github.io/'
-#languageCode = 'en-us'
-defaultContentLanguage = 'en-us'
+baseURL = 'https://blog.vinhld-homelab.io.vn/'
+languageCode = 'vi-VN'
+defaultContentLanguage = 'vi'
 title = 'VinhLD'
 paginate = 3
 theme = 'maverick'
@@ -11,8 +11,8 @@ publishdir = "docs"
 
 [params]
   logo = '/assets/favicon.ico'
-  description = "Technology Blog"
-  author = 'Vincent'
+  description = 'Ghi chép thực hành về IoT, hệ thống nhúng, homelab, bảo mật và AI.'
+  author = 'Lin Đức Vinh'
 
   [params.comments]
     enabled = false
@@ -22,24 +22,24 @@ publishdir = "docs"
 [menu]
   [[menu.main]]
     identifier = "about"
-    name = "About"
+    name = "Về mình"
     url = "/about/"
-    weight = -110
+    weight = 30
   [[menu.main]]
     identifier = "posts"
-    name = "Post"
+    name = "Ghi chú"
     url = "/posts/"
-    weight = -200
+    weight = 10
   [[menu.main]]
-    identifier = "changelog"
-    name = "Changelog"
-    url = "/changelog/"
-    weight = -290
+    identifier = "projects"
+    name = "Dự án"
+    url = "/projects/"
+    weight = 20
   [[menu.main]]
     identifier = "search"
-    name = "Search"
+    name = "Tìm kiếm"
     url = "/search/"
-    weight = -150
+    weight = 40
 
 [markup]
   [markup.goldmark.renderer]
