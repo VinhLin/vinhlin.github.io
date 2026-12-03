@@ -37,5 +37,6 @@ Mục tiêu của mình là trở thành một kỹ sư có chiều sâu ở IoT
 
 - [GitHub](https://github.com/VinhLin)
 - [LinkedIn](https://www.linkedin.com/in/vinh-lin-3921a8191/)
-- [YouTube](https://www.youtube.com/@vinhlin5194)
 - [Facebook](https://www.facebook.com/vinh.linduc/)
+- Zalo: 0773833642
+

@@ -28,7 +28,7 @@
     </div>
     {{ end }}
   </header>
-  {{ if and (eq .Section "posts") (gt .WordCount 900) }}
+  {{ if and (eq .Section "posts") (gt .WordCount 500) }}
   <details class="post-toc">
     <summary>Mục lục bài viết</summary>
     {{ .TableOfContents }}

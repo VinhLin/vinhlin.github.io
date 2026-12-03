@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.vinhld-homelab.io.vn/services/</loc>
+    <lastmod>2026-12-03T12:00:00+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/pages/</loc>
+    <lastmod>2026-12-03T12:00:00+07:00</lastmod>
+  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/others/blog_page/</loc>
     <lastmod>2026-11-28T10:38:05+07:00</lastmod>
   </url><url>
@@ -12,9 +18,6 @@
     <lastmod>2026-11-28T00:00:00+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/</loc>
-    <lastmod>2026-11-28T00:00:00+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/pages/</loc>
     <lastmod>2026-11-28T00:00:00+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/resources/</loc>

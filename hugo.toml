@@ -21,6 +21,11 @@ publishdir = "docs"
 
 [menu]
   [[menu.main]]
+    identifier = "services"
+    name = "Dịch vụ"
+    url = "/services/"
+    weight = 25
+  [[menu.main]]
     identifier = "about"
     name = "Về mình"
     url = "/about/"

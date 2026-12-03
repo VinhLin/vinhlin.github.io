@@ -14,4 +14,5 @@ draft = false
 <div class="home-actions">
   <a class="button button-primary" href="/posts/">Khám phá ghi chú <span aria-hidden="true">→</span></a>
   <a class="button button-quiet" href="/about/">Về mình</a>
+  <a class="button button-quiet" href="/services/">Dịch vụ kỹ thuật</a>
 </div>
