@@ -2,6 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/disk/</loc>
+    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
+    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/</loc>
+    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/</loc>
+    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/windows/</loc>
+    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
+  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/services/</loc>
     <lastmod>2026-12-03T12:00:00+07:00</lastmod>
   </url><url>
@@ -9,9 +24,6 @@
     <lastmod>2026-12-03T12:00:00+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/others/blog_page/</loc>
-    <lastmod>2026-11-28T10:38:05+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
     <lastmod>2026-11-28T10:38:05+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/projects/</loc>
@@ -502,7 +514,5 @@
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/iot/hardware/unihiker/</loc>
     <lastmod>2024-04-01T17:34:03+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/tags/</loc>
   </url>
 </urlset>

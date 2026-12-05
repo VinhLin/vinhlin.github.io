@@ -16,6 +16,21 @@
 
     
     {
+      "id": "b7168bab31f1511f6767c6ed26d899d4e29c2d7a",
+      "title": "Resize Disk Win10",
+      "summary": "Tăng dung lượng ổ cứng trên Windows-10",
+      "content_text": "Mình có tạo một máy ảo gọi là Win10-VM. Ban đầu dung lượng ổ C mình chỉ để có 100GB thôi, và giờ đã cạn dung lượng.\nNên mình tăng thêm 30GB dung lượng SSD cho máy ảo Win10-VM này.\nTrên ESXi mình điền lại thông tin ổ cứng thành 130GB, sau đó nhấn Save\nQuay lại Win10-VM, mình cần tải một công cụ để có thể gộp ổ tăng dung lượng.\nPhần mềm mình chọn là DiskGenius, tải về và cài đặt.\nMở phần mềm, phải chuột vào ổ C -\u0026gt; Extend partition.\nDùng hết tất cả 30GB, nhấn OK theo hướng dẫn là xong.\nKhi hoàn tất, nó sẽ yêu cầu mình restart lại máy, tiến hành restart.\nKết quả Sau khi restart, mình kiểm tra lại dung lượng. Vậy là đã tăng dung lượng thành công. ",
+      "content_html": "\u003cp\u003eMình có tạo một máy ảo gọi là \u003cstrong\u003eWin10-VM\u003c/strong\u003e. Ban đầu dung lượng ổ \u003ccode\u003eC\u003c/code\u003e mình chỉ để có 100GB thôi, và giờ đã cạn dung lượng.\u003c/p\u003e\n\u003cp\u003eNên mình \u003cstrong\u003etăng thêm 30GB\u003c/strong\u003e dung lượng SSD cho máy ảo \u003cstrong\u003eWin10-VM\u003c/strong\u003e này.\u003c/p\u003e\n\u003cp\u003e\u003cimg\r\n  src=\"/image/Others/Resize_Disk_Win10/Hinh_1.png\"\r\n  alt=\"Hình 1\"\r\n  loading=\"lazy\"\r\n  decoding=\"async\"\r\n  class=\"full-width\"\r\n/\u003e\r\n\r\n\u003c/p\u003e\n\u003cp\u003eTrên ESXi mình điền lại thông tin ổ cứng thành \u003cstrong\u003e130GB\u003c/strong\u003e, sau đó nhấn \u003cstrong\u003eSave\u003c/strong\u003e\u003c/p\u003e\n\u003cp\u003eQuay lại \u003cstrong\u003eWin10-VM\u003c/strong\u003e, mình cần tải một công cụ để có thể gộp ổ tăng dung lượng.\u003c/p\u003e\n\u003cp\u003ePhần mềm mình chọn là \u003ca href=\"https://www.diskgenius.com/\"\u003eDiskGenius\u003c/a\u003e, tải về và cài đặt.\u003c/p\u003e\n\u003cp\u003eMở phần mềm, phải chuột vào ổ \u003ccode\u003eC\u003c/code\u003e -\u0026gt; \u003cstrong\u003eExtend partition\u003c/strong\u003e.\u003c/p\u003e\n\u003cp\u003e\u003cimg\r\n  src=\"/image/Others/Resize_Disk_Win10/Hinh_2.png\"\r\n  alt=\"Hình 2\"\r\n  loading=\"lazy\"\r\n  decoding=\"async\"\r\n  class=\"full-width\"\r\n/\u003e\r\n\r\n\u003c/p\u003e\n\u003cp\u003e\u003cimg\r\n  src=\"/image/Others/Resize_Disk_Win10/Hinh_3.png\"\r\n  alt=\"Hình 3\"\r\n  loading=\"lazy\"\r\n  decoding=\"async\"\r\n  class=\"full-width\"\r\n/\u003e\r\n\r\n\u003c/p\u003e\n\u003cp\u003eDùng hết tất cả 30GB, nhấn OK theo hướng dẫn là xong.\u003c/p\u003e\n\u003cp\u003eKhi hoàn tất, nó sẽ yêu cầu mình restart lại máy, tiến hành restart.\u003c/p\u003e\n\u003ch3 id=\"kết-quả\"\u003eKết quả\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eSau khi restart, mình kiểm tra lại dung lượng.\u003c/li\u003e\n\u003cli\u003eVậy là đã tăng dung lượng thành công.\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003e\u003cimg\r\n  src=\"/image/Others/Resize_Disk_Win10/Hinh_4.png\"\r\n  alt=\"Hình 4\"\r\n  loading=\"lazy\"\r\n  decoding=\"async\"\r\n  class=\"full-width\"\r\n/\u003e\r\n\r\n\u003c/p\u003e\n",
+      "url": "https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/",
+      "date_published": "5126-05-09T1219:55:00+07:00",
+      "date_modified": "5126-05-09T1219:55:00+07:00",
+      "author": {
+        "name": "Lin Đức Vinh",
+        "url": "https://blog.vinhld-homelab.io.vn/"
+      }
+    },
+    
+    {
       "id": "b72d635d5b7212b5bb8053e7441fde64054aee7a",
       "title": "Blog_Page",
       "summary": "",

@@ -10,6 +10,22 @@
 		
 		
 		
+			<lastBuildDate>Sat, 05 Dec 2026 18:19:25 +0700</lastBuildDate>
+		
 			<atom:link href="https://blog.vinhld-homelab.io.vn/tags/atom.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Disk</title>
+				<link>https://blog.vinhld-homelab.io.vn/tags/disk/</link>
+				<pubDate>Sat, 05 Dec 2026 18:19:25 +0700</pubDate>
+				<guid>https://blog.vinhld-homelab.io.vn/tags/disk/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Windows</title>
+				<link>https://blog.vinhld-homelab.io.vn/tags/windows/</link>
+				<pubDate>Sat, 05 Dec 2026 18:19:25 +0700</pubDate>
+				<guid>https://blog.vinhld-homelab.io.vn/tags/windows/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>

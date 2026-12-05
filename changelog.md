@@ -330,6 +330,7 @@ STT |		Tiêu đề			|		Mô tả				|
 27  | [Acquy_UPS][Acquy_UPS]		| Ghi chú lại về loại, cách test và thay thế acquy cho UPS |
 28  | [Bom_lop_Mini][Bom_lop_Mini]	| Ghi chú về công cụ bơm lốp mini và áp suất bánh xe |
 29  | [Vietnix_Test][Vietnix_Test]	| Ghi chú về bài thi ứng tuyển bên Vietnix	|
+30  | [Resize_Disk_Win10][Resize_Disk_Win10] | Ghi chú về cách tăng dung lượng trên Win-10 |
 
 [Ngoai_ngu]: https://blog.vinhld-homelab.io.vn/posts/others/goc_nhin_ve_ngoai_ngu/
 [Hardware_Hacking]: https://blog.vinhld-homelab.io.vn/posts/others/suy_nghi_ve_hardware_hacking/
@@ -360,6 +361,7 @@ STT |		Tiêu đề			|		Mô tả				|
 [Acquy_UPS]: https://blog.vinhld-homelab.io.vn/posts/others/acquy_ups/
 [Bom_lop_Mini]: https://blog.vinhld-homelab.io.vn/posts/others/bom_lop_mini/
 [Vietnix_Test]: https://blog.vinhld-homelab.io.vn/posts/others/vietnix_test/
+[Resize_Disk_Win10]: https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/
 
 ## AI
 

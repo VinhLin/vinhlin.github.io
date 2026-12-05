@@ -127,6 +127,7 @@ hugo new posts/Others/Samsung_Switch.md
 hugo new posts/Others/Acquy_UPS.md
 hugo new posts/Others/Bom_lop_Mini.md
 hugo new posts/Others/Vietnix_Test.md
+hugo new posts/Others/Resize_Disk_Win10.md
 ```
 
 ### Embedded - IoT:

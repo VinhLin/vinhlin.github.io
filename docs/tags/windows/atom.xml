@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Windows on VinhLD</title>
+		<link>https://blog.vinhld-homelab.io.vn/tags/windows/</link>
+		<description>Recent content in Windows on VinhLD</description>
+		<generator>Hugo</generator>
+		<language>vi-VN</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2026 18:19:25 +0700</lastBuildDate>
+		
+			<atom:link href="https://blog.vinhld-homelab.io.vn/tags/windows/atom.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Resize Disk Win10</title>
+				<link>https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/</link>
+				<pubDate>Sat, 05 Dec 2026 18:19:25 +0700</pubDate>
+				<guid>https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/</guid>
+				<description>&lt;p&gt;Mình có tạo một máy ảo gọi là &lt;strong&gt;Win10-VM&lt;/strong&gt;. Ban đầu dung lượng ổ &lt;code&gt;C&lt;/code&gt; mình chỉ để có 100GB thôi, và giờ đã cạn dung lượng.&lt;/p&gt;&#xA;&lt;p&gt;Nên mình &lt;strong&gt;tăng thêm 30GB&lt;/strong&gt; dung lượng SSD cho máy ảo &lt;strong&gt;Win10-VM&lt;/strong&gt; này.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img&#xD;&#xA;  src=&#34;https://blog.vinhld-homelab.io.vn/image/Others/Resize_Disk_Win10/Hinh_1.png&#34;&#xD;&#xA;  alt=&#34;Hình 1&#34;&#xD;&#xA;  loading=&#34;lazy&#34;&#xD;&#xA;  decoding=&#34;async&#34;&#xD;&#xA;  class=&#34;full-width&#34;&#xD;&#xA;/&gt;&#xD;&#xA;&#xD;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;Trên ESXi mình điền lại thông tin ổ cứng thành &lt;strong&gt;130GB&lt;/strong&gt;, sau đó nhấn &lt;strong&gt;Save&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Quay lại &lt;strong&gt;Win10-VM&lt;/strong&gt;, mình cần tải một công cụ để có thể gộp ổ tăng dung lượng.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
