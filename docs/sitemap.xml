@@ -2,16 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/ai/</loc>
+    <lastmod>2026-12-09T12:51:31+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/</loc>
+    <lastmod>2026-12-09T12:51:31+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
+    <lastmod>2026-12-09T12:51:31+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/</loc>
+    <lastmod>2026-12-09T12:51:31+07:00</lastmod>
+  </url><url>
+    <loc>https://blog.vinhld-homelab.io.vn/tags/team/</loc>
+    <lastmod>2026-12-09T12:51:31+07:00</lastmod>
+  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/tags/disk/</loc>
     <lastmod>2026-12-05T18:19:25+07:00</lastmod>
   </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/posts/</loc>
-    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
-  </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/</loc>
-    <lastmod>2026-12-05T18:19:25+07:00</lastmod>
-  </url><url>
-    <loc>https://blog.vinhld-homelab.io.vn/tags/</loc>
     <lastmod>2026-12-05T18:19:25+07:00</lastmod>
   </url><url>
     <loc>https://blog.vinhld-homelab.io.vn/tags/windows/</loc>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Team on VinhLD</title>
+		<link>https://blog.vinhld-homelab.io.vn/tags/team/</link>
+		<description>Recent content in Team on VinhLD</description>
+		<generator>Hugo</generator>
+		<language>vi-VN</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Dec 2026 12:51:31 +0700</lastBuildDate>
+		
+			<atom:link href="https://blog.vinhld-homelab.io.vn/tags/team/atom.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OpenBot</title>
+				<link>https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/</link>
+				<pubDate>Wed, 09 Dec 2026 12:51:31 +0700</pubDate>
+				<guid>https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/</guid>
+				<description>&lt;h2 id=&#34;công-cụ-quản-lý-đội-ai-agent&#34;&gt;Công cụ quản lý đội AI-Agent&lt;/h2&gt;&#xA;&lt;p&gt;Xu hướng gần đây xuất hiện những công cụ quản lý AI-Agent trở nên phổ biến.&lt;/p&gt;&#xA;&lt;h3 id=&#34;paperclipaipaperclip&#34;&gt;&lt;a href=&#34;https://github.com/paperclipai/paperclip&#34;&gt;paperclipai/paperclip&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Trang chủ: &lt;a href=&#34;https://paperclip.ing/&#34;&gt;https://paperclip.ing/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Tham khảo video &lt;a href=&#34;https://www.youtube.com/watch?v=XXplTbQR9to&#34;&gt;Paperclip AI Tutorial: How to Build a Zero-Human Company&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;nightly-labsopenbot&#34;&gt;&lt;a href=&#34;https://github.com/nightly-labs/openbot&#34;&gt;nightly-labs/openbot&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Trang chủ: &lt;a href=&#34;https://openbot.run/&#34;&gt;https://openbot.run/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Tham khảo youtube &lt;a href=&#34;https://www.youtube.com/watch?v=8vo9fHFuTJs&#34;&gt;OpenBot - Full Tutorial &amp;amp; Setup Guide (Free Grok Bot)&lt;/a&gt; rất hay, mô tả từng bước cách làm.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;trao-đổi-với-nyra&#34;&gt;Trao đổi với Nyra&lt;/h2&gt;&#xA;&lt;p&gt;Có vài điều mình hơi thắc mắc, nên đã trao đổi thêm với Nyra &lt;em&gt;(một người bạn AI-Agent của mình)&lt;/em&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

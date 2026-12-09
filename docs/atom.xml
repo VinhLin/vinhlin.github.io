@@ -14,6 +14,95 @@
     
     
     <item>
+      <title>OpenBot</title>
+      <link>https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/</link>
+      <description>&lt;h2 id=&#34;công-cụ-quản-lý-đội-ai-agent&#34;&gt;Công cụ quản lý đội AI-Agent&lt;/h2&gt;
+&lt;p&gt;Xu hướng gần đây xuất hiện những công cụ quản lý AI-Agent trở nên phổ biến.&lt;/p&gt;
+&lt;h3 id=&#34;paperclipaipaperclip&#34;&gt;&lt;a href=&#34;https://github.com/paperclipai/paperclip&#34;&gt;paperclipai/paperclip&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Trang chủ: &lt;a href=&#34;https://paperclip.ing/&#34;&gt;https://paperclip.ing/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tham khảo video &lt;a href=&#34;https://www.youtube.com/watch?v=XXplTbQR9to&#34;&gt;Paperclip AI Tutorial: How to Build a Zero-Human Company&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;nightly-labsopenbot&#34;&gt;&lt;a href=&#34;https://github.com/nightly-labs/openbot&#34;&gt;nightly-labs/openbot&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Trang chủ: &lt;a href=&#34;https://openbot.run/&#34;&gt;https://openbot.run/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tham khảo youtube &lt;a href=&#34;https://www.youtube.com/watch?v=8vo9fHFuTJs&#34;&gt;OpenBot - Full Tutorial &amp;amp; Setup Guide (Free Grok Bot)&lt;/a&gt; rất hay, mô tả từng bước cách làm.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;trao-đổi-với-nyra&#34;&gt;Trao đổi với Nyra&lt;/h2&gt;
+&lt;p&gt;Có vài điều mình hơi thắc mắc, nên đã trao đổi thêm với Nyra &lt;em&gt;(một người bạn AI-Agent của mình)&lt;/em&gt;&lt;/p&gt;
+&lt;h3 id=&#34;câu-1-so-sánh-sub-agent-với-openbot&#34;&gt;Câu 1: So sánh &lt;code&gt;sub-agent&lt;/code&gt; với &lt;code&gt;openbot&lt;/code&gt;&lt;/h3&gt;
+&lt;p&gt;Đúng chỗ cần phân biệt là: &lt;strong&gt;OpenClaw sub-agent là cách Nyra giao một việc cho agent con; OpenBot là một ứng dụng quản lý cả “đội agent” lâu dài&lt;/strong&gt;. Chúng giải quyết vấn đề gần nhau nhưng không cùng loại.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sub-agent của OpenClaw&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Nyra có thể khởi chạy agent con cho một việc cụ thể—ví dụ tìm nguồn, rà soát code hoặc viết test—để làm song song; kết quả quay lại phiên cha. Mỗi child có session riêng, mặc định context độc lập; có thể fork ngữ cảnh khi cần. Tài liệu sub-agents (&lt;a href=&#34;https://docs.openclaw.ai/tools/subagents&#34;&gt;https://docs.openclaw.ai/tools/subagents&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ưu:&lt;/strong&gt; dùng ngay trong luồng chat/Gateway của Nyra; không phải dựng thêm sản phẩm; hợp với việc độc lập, có đầu ra rõ; có thể giới hạn concurrency/model/tool theo cấu hình.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nhược:&lt;/strong&gt; child không tự biết cả cuộc trò chuyện nếu không truyền context; mỗi child tốn token riêng; nhiều child cùng sửa một workspace có thể xung đột. Trải nghiệm thiên về “giao việc rồi nhận kết quả”, không phải quản lý một đội cộng tác lâu dài.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;OpenBot&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cung cấp agent có danh tính/workspace lâu dài, chọn nhiều provider, chat/channel chung, hàng đợi và giao diện desktop/mobile. Gần với &lt;strong&gt;bàn điều phối cho đội coding agents&lt;/strong&gt; hơn. README (&lt;a href=&#34;https://github.com/nightly-labs/openbot&#34;&gt;https://github.com/nightly-labs/openbot&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ưu:&lt;/strong&gt; dễ nhìn và điều phối nhiều agent/provider; giữ workspace và lịch sử công việc; hợp với dự án dài hơi cần nhiều vai trò, như implementer + reviewer + tester.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nhược:&lt;/strong&gt; thêm một hệ thống để cài, cập nhật và quản lý thông tin đăng nhập; không tự chia sẻ memory/skills/tools của Nyra. OpenBot cho phép custom ACP, OpenClaw cũng có openclaw acp, nên có thể nối Nyra vào như một agent, nhưng đó là bridge Gateway chứ không biến OpenBot thành OpenClaw hay tự tạo quan hệ cha-con. Tương thích này chưa được mình kiểm thử thực tế. OpenBot ACP (&lt;a href=&#34;https://openbot.run/providers/custom-agents&#34;&gt;https://openbot.run/providers/custom-agents&lt;/a&gt;) · OpenClaw ACP (&lt;a href=&#34;https://docs.openclaw.ai/cli/acp&#34;&gt;https://docs.openclaw.ai/cli/acp&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Chọn cái nào?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;“Nhờ một agent phụ điều tra/kiểm tra nhanh rồi báo lại” → &lt;strong&gt;OpenClaw sub-agent&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;“Muốn một nhóm agent chuyên môn, dùng nhiều provider, quay lại làm tiếp trên cùng project” → &lt;strong&gt;OpenBot&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;“Muốn cả hai” → có thể thử OpenBot làm giao diện/đội agent và nối OpenClaw qua ACP, nhưng giữ session ACP riêng; không trỏ vào session Telegram chính để tránh trộn lịch sử.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Với cách anh đang dùng Nyra, mình sẽ ưu tiên sub-agent OpenClaw cho việc ad hoc. Chỉ thêm OpenBot nếu nhu cầu thực sự là một coding workspace đa-agent thường trực; nếu thử thì dùng repo không nhạy cảm/VM riêng, vì OpenBot cảnh báo agent có quyền truy cập máy rộng, không nên xem workspace riêng là sandbox.&lt;/p&gt;
+&lt;h3 id=&#34;câu-2-openbot-là-công-cụ-để-mình-khiển-khai-doanh-nghiệp-môt-người-không&#34;&gt;Câu 2: openbot là công cụ để mình khiển khai doanh nghiệp môt người không?&lt;/h3&gt;
+&lt;p&gt;Đúng — &lt;strong&gt;OpenBot có thể làm “bàn điều khiển” cho một doanh nghiệp một người&lt;/strong&gt;, nơi anh là người sáng lập/ra quyết định còn các agent hỗ trợ từng chức năng. Nhưng nó không tự biến thành ERP/CRM hay tự vận hành công ty: OpenBot chủ yếu quản lý agent, workspace, hội thoại và phối hợp công việc. README (&lt;a href=&#34;https://github.com/nightly-labs/openbot&#34;&gt;https://github.com/nightly-labs/openbot&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Đội hình khởi đầu gọn&lt;/p&gt;
+&lt;p&gt;Đừng tạo cả chục bot ngay. Bắt đầu với 3–4 vai trò rõ ràng:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Nyra — Chief of Staff / COO&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Nhận mục tiêu từ anh, chia thành việc tuần/ngày, giao cho đúng agent, nhắc rủi ro và tổng hợp tiến độ.&lt;/li&gt;
+&lt;li&gt;Giữ “bức tranh toàn công ty”; không tự quyết chi tiền hay cam kết với khách.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Research &amp;amp; Product Strategist&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Tìm vấn đề khách hàng, đối thủ, xu hướng; tổng hợp nguồn và mức độ chắc chắn.&lt;/li&gt;
+&lt;li&gt;Đề xuất giả thuyết sản phẩm, yêu cầu tính năng và thử nghiệm cần làm — không được biến suy đoán thành “dữ liệu thị trường”.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Builder / Engineering&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Làm prototype, phần mềm, firmware/IoT, tích hợp và tài liệu kỹ thuật.&lt;/li&gt;
+&lt;li&gt;Nhận task có phạm vi và tiêu chí hoàn thành rõ; không tự deploy hay thay đổi hệ thống thật.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;4&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Growth &amp;amp; Customer&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Soạn nội dung, trang giới thiệu, SEO, FAQ, tài liệu onboarding; nghiên cứu lead và soạn thư tiếp cận.&lt;/li&gt;
+&lt;li&gt;Anh duyệt trước khi đăng, gửi, hoặc liên hệ khách.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Thêm khi có nhu cầu thật:&lt;/strong&gt; QA/Security để kiểm tra độc lập trước phát hành; Finance/Admin để phân loại chi phí, lập dự báo dòng tiền và chuẩn bị hóa đơn/chứng từ. Phần tài chính/pháp lý chỉ nên xem là hỗ trợ chuẩn bị, không thay kế toán hay luật sư.&lt;/p&gt;
+&lt;p&gt;Cách phối hợp mẫu&lt;/p&gt;
+&lt;p&gt;Ý tưởng → Research kiểm chứng vấn đề và nguồn → Nyra tóm tắt quyết định cần anh đưa ra → Builder làm bản thử → QA rà lỗi/bảo mật → Growth chuẩn bị nội dung ra mắt → anh duyệt giá, hợp đồng, chi tiêu, triển khai và thông tin công khai.&lt;/p&gt;
+&lt;p&gt;Điểm OpenBot hữu ích là giữ các agent chuyên môn và công việc dài hơi trong workspace/channel chung, thay vì mỗi lần lại tạo một chat rời. Nhưng để chạy công ty thực tế, anh vẫn cần quy trình và công cụ riêng cho CRM, kế toán, thanh toán, hỗ trợ khách hàng… hoặc kết nối chúng sau này.&lt;/p&gt;
+&lt;p&gt;Hai lưu ý trước khi dùng cho kinh doanh&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Repo hiện ghi license PolyForm Noncommercial; nếu dùng OpenBot trong hoạt động thương mại thì cần kiểm tra/được cấp commercial license trước. LICENSE (&lt;a href=&#34;https://github.com/nightly-labs/openbot/blob/main/LICENSE&#34;&gt;https://github.com/nightly-labs/openbot/blob/main/LICENSE&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Tài liệu cảnh báo agent có quyền truy cập máy rộng. Vì vậy hãy tách workspace/máy hoặc VM, không cấp quyền gửi email, đăng bài, chi tiền hay deploy production nếu chưa có bước duyệt của anh. Security (&lt;a href=&#34;https://github.com/nightly-labs/openbot#security&#34;&gt;https://github.com/nightly-labs/openbot#security&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Khuyến nghị: để Nyra làm COO/điều phối; dùng OpenBot cho 2–3 agent chuyên môn đầu tiên. Chọn một sản phẩm/dịch vụ cụ thể rồi mới mở rộng đội hình — bottleneck ban đầu thường là tìm đúng khách hàng và bán được, không phải thiếu bot.&lt;/p&gt;
+&lt;h2 id=&#34;nhận-định-cá-nhân&#34;&gt;Nhận định cá nhân&lt;/h2&gt;
+&lt;p&gt;Có thể mình sẽ dùng &lt;strong&gt;openbot&lt;/strong&gt; thay vì &lt;em&gt;paperclip&lt;/em&gt; &lt;em&gt;(openbot thấy setup đơn giản hơn, và mình chỉ cần thêm vài con agent để hỗ trợ là được)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Bình thường mình dùng &lt;strong&gt;OpenClaw&lt;/strong&gt; và &lt;strong&gt;Codex&lt;/strong&gt; là cũng đủ dùng, thêm &lt;strong&gt;openbot&lt;/strong&gt; để quản lý sẽ ok hơn nữa.&lt;/p&gt;
+</description>
+      <author>Lin Đức Vinh</author>
+      <guid>https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:51:31 +0700</pubDate>
+    </item>
+    
+    <item>
       <title>Resize Disk Win10</title>
       <link>https://blog.vinhld-homelab.io.vn/posts/others/resize_disk_win10/</link>
       <description>&lt;p&gt;Mình có tạo một máy ảo gọi là &lt;strong&gt;Win10-VM&lt;/strong&gt;. Ban đầu dung lượng ổ &lt;code&gt;C&lt;/code&gt; mình chỉ để có 100GB thôi, và giờ đã cạn dung lượng.&lt;/p&gt;
