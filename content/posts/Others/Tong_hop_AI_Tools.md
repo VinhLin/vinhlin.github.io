@@ -1,6 +1,6 @@
 +++
 title = 'Tong_hop_AI_Tools'
-date = 2026-11-12T11:33:27+07:00
+date = 2026-12-22T11:33:27+07:00
 draft = true
 +++
 
@@ -45,18 +45,71 @@ Tham khảo thêm về [Hugging Face](https://huggingface.co/tasks)
 
 ![Hinh 2](/image/Others/Tong_hop_AI_Tools/Hinh_2.png)
 
+### 3. [jub0t/Concat](https://github.com/jub0t/concat)
+> *Concat là một trình dựng video desktop đa nền tảng, có timeline nhiều track, captions/effects/export và MCP tích hợp cho agent* </br>
+
+### 4. [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)
+
+![Hinh 7](/image/Others/Tong_hop_AI_Tools/Hinh_7.jpg)
+
+------------------------------------------------------------
+## Tạo ảnh
+
+### [open-higgsfield](https://www.openhiggsfield.ai/)
+- Github dự án: [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)
+- `wide-trace/open-higgsfield` là một studio web mã nguồn mở (BYOK — Bring Your Own Key) đóng vai trò giao diện tạo ảnh và video thống nhất cho hệ sinh thái Higgsfield AI.
+- **Dùng OpenHiggsfield** khi bạn làm nội dung/video nghiêm túc, muốn **so sánh trực tiếp nhiều model**, kiểm soát chặt start/end frame, reference image, batch render và tái sử dụng (reuse) chính xác bộ thông số cũ mà không bị khóa vào một hệ sinh thái.
+
 ------------------------------------------------------------
 ## AI Assistant - Trợ lý AI
 
+![Hinh 3](/image/Others/Tong_hop_AI_Tools/Hinh_3.png)
+
 ### 1. [OpenClaw](https://blog.vinhld-homelab.io.vn/posts/system-devops/openclaw/)
+
+### 2. [PicoClaw](https://picoclaw.io/)
+- Github project [sipeed/picoclaw](https://github.com/sipeed/picoclaw)
+- Một dự án được viết bằng Golang, có thể chạy trên máy tính nhúng.
+
+------------------------------------------------------------
+## Công việc quản lý AI
+
+### 1. [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
 ### 2. Dự án [AstrBot](https://astrbot.app/)
 - Github project [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
 - Docs: https://docs.astrbot.app/en/
 
-### 3. [PicoClaw](https://picoclaw.io/)
-- Github project [sipeed/picoclaw](https://github.com/sipeed/picoclaw)
-- Một dự án được viết bằng Golang, có thể chạy trên máy tính nhúng.
+### 3. [OpenBot](https://open.bot/)
+- Github [CopilotKit/OpenBot](https://github.com/CopilotKit/openbot)
+- Bài viết về [OpenBot](https://blog.vinhld-homelab.io.vn/posts/system-devops/openbot/)
+
+------------------------------------------------------------
+## Tradding:
+- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+- https://github.com/tauricresearch/tradingagents
+- https://github.com/ZhuLinsen/daily_stock_analysis
+- [Awesome ChatGPT Trading](https://github.com/51bodila/awesome-chatgpt-trading)
+
+![Hinh 4](/image/Others/Tong_hop_AI_Tools/Hinh_4.jpg)
+
+-----------------------------------------------------------
+## AI Pentest
+
+### 1. [BaaRai/ARTEX](https://github.com/baarai/artex)
+
+### 2. [usestrix/strix](https://github.com/usestrix/strix)
+
+### 3. [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+
+### OSINT
+- [cporter202/social-media-scraping-apis](https://github.com/cporter202/social-media-scraping-apis)
+
+![Hinh 5](/image/Others/Tong_hop_AI_Tools/Hinh_5.png)
+
+- [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris)
+
+![Hinh 6](/image/Others/Tong_hop_AI_Tools/Hinh_6.jpg)
 
 ------------------------------------------------------------
 ## AI phân tích dữ liệu
@@ -76,22 +129,16 @@ Tham khảo thêm về [Hugging Face](https://huggingface.co/tasks)
 - https://github.com/storytold/craft-anything
 
 ------------------------------------------------------------
-## Tradding:
-- [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
-- https://github.com/tauricresearch/tradingagents
-- https://github.com/ZhuLinsen/daily_stock_analysis
-
-------------------------------------------------------------
 ## Lưu trữ tài liệu
 
-### Mã nguồn mở [Open Notebook](https://www.open-notebook.ai/)
+### 1. Mã nguồn mở [Open Notebook](https://www.open-notebook.ai/)
 - Dự án mã nguồn mở, tương tự như **NotebookLM của Google**.
 - Với dự án này có thể tận dụng với API của các mô hình AI khác.
 - Tài liệu:
 > *[Github project](https://github.com/lfnovo/open-notebook)* </br>
 > *[Docs](https://www.open-notebook.ai/basics.html)* </br>
 
-### Tencent/WeKnora
+### 2. Tencent/WeKnora
 - https://github.com/Tencent/WeKnora
 - Bài viết [RAG_Model](https://blog.vinhld-homelab.io.vn/posts/system-devops/rag_model/)
 
@@ -111,13 +158,6 @@ Tham khảo thêm về [Hugging Face](https://huggingface.co/tasks)
 ### Xử lý file *(thấy giống WPS)*
 - https://github.com/snapotter-hq/snapotter
 
-### Công việc quản lý AI Coding
-- https://github.com/anomalyco/opencode
-
-### AI Pentest
-- https://github.com/usestrix/strix
-- https://github.com/vxcontrol/pentagi
-
 ### Train model AI
 - https://github.com/JustVugg/colibri
 
@@ -126,3 +166,13 @@ Tham khảo thêm về [Hugging Face](https://huggingface.co/tasks)
 
 ### Research
 - https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md
+
+### [madler/zlib](https://github.com/madler/zlib)
+
+![Hinh 8](/image/Others/Tong_hop_AI_Tools/Hinh_8.jpg)
+
+### [VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator)
+
+![Hinh 9](/image/Others/Tong_hop_AI_Tools/Hinh_9.jpg)
+
+

@@ -82,3 +82,8 @@ Timeline (GSAP) → Render → MP4
 
 ![Result](/image/Others/HeyGen_AI/Test-Hyperframes.png)
 
+### Phim ngắn hoạt hình AI
+- Sau nhiều lần thử nghiệm, mình đã dùng công cụ để làm **phim hoạt hình ngắn AI**.
+- Lấy chủ đề là **Quà tặng cuộc sống**, đăng lên Youtube và Tiktok:
+> **List shorrt video youtube: [Quà tặng cuộc sống](https://www.youtube.com/playlist?list=PLC9YWo_kcsR4)** </br>
+> **[Tiktok](https://www.tiktok.com/@vinhlinduc17)** </br>
